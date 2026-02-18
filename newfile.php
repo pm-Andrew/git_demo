@@ -1,1 +1,1 @@
-<?php echo "burgers";
+<?php echo "Burgers & Ice Cream";
